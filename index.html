@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VNU Tests B1 · Luyện thi tiếng Anh Bậc 3</title>
+<meta name="description" content="App luyện thi VNU Tests tiếng Anh Bậc 3 (B1): đề minh họa chính thức, 2 đề luyện, nghe – nói – đọc – viết, chấm điểm và giải thích.">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#home" data-nav="home">
+      <span class="brand-mark">VNU</span>
+      <span class="brand-text">
+        <strong>Tests English</strong>
+        <small>Luyện thi Bậc 3 · B1</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <button class="nav-btn" data-nav="home">Đề thi</button>
+      <button class="nav-btn" data-nav="library">Thư viện</button>
+      <button class="nav-btn" data-nav="guide">Hướng dẫn</button>
+    </nav>
+
+    <div class="topbar-right">
+      <span id="clock" class="clock hidden" aria-live="off">00:00</span>
+      <button id="btn-submit-top" class="btn btn-primary btn-sm hidden" data-act="submit">Nộp bài</button>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="view" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p><strong>VNU Tests English B1 – app luyện thi offline.</strong> Nội dung đề minh họa lấy từ PDF công bố của ULIS – ĐHQGHN; các đề luyện do app biên soạn và có ghi rõ. File nghe được tổng hợp từ lời thoại do app viết, khớp câu hỏi và đáp án, vì ULIS không công bố audio của đề minh họa.</p>
+    <p class="muted">Chạy hoàn toàn trên máy bạn: không cần mạng, không gửi dữ liệu đi đâu. Tiến độ lưu trong trình duyệt.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/engine.js"></script>
+<script src="assets/js/data/exam-bac3-official.js"></script>
+<script src="assets/js/data/exam-bac3-mock1.js"></script>
+<script src="assets/js/data/exam-bac3-mock2.js"></script>
+<script src="assets/js/data/exam-bac3-mock3.js"></script>
+<script src="assets/js/data/exam-bac3-mock4.js"></script>
+<script src="assets/js/data/exam-bac3-mock5.js"></script>
+<script src="assets/js/data/exam-vnu-reading.js"></script>
+<script src="assets/js/data/exam-vstep-listening.js"></script>
+<script src="assets/js/data/library-writing.js"></script>
+<script src="assets/js/data/library-speaking.js"></script>
+<script src="assets/js/data/library-notes.js"></script>
+<script src="assets/js/data/library-vocab.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
